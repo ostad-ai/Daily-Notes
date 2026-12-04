@@ -4,6 +4,9 @@
 - I would be happy to get **comments** and **feedbacks** on my notes and/or about my other repositories.
 - you can also tell me which **topics** you prefer.
 
+## 🎉 Desktop Doodle, version v0.7 (رهاهگاگ  رومیزی، پچین نو)
+[Day 29 — December 4, 2026](./Notes/2026-12-04.md) *The new version v0.7, of **Desktop Doodle**, the free sketchpad, is out.* :desktop_computer:
+
 ## 🎉 MonkeyMath, New version, v0.2 (میمون_انگارش، پچین نو)
 [Day 28 — November 26, 2026](./Notes/2026-11-26.md) *The new version, v0.2, of **MonkeyMath**, the free educational game about mathematics, is out.* :video_game:
     
