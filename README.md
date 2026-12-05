@@ -4,6 +4,9 @@
 - I would be happy to get **comments** and **feedbacks** on my notes and/or about my other repositories.
 - you can also tell me which **topics** you prefer.
 
+## 🎉 Plane-In-The-Sky, v0.3 and a patch for Desktop Doodle (  هواپیما_در_آسمان، پچین نو؛ و یک بهبود برای رهانگار رومیزی)
+[Day 30 — December 5, 2026](./Notes/2026-12-05.md) *The new version v0.3, of **Plane-In-The_sky**, and a patch v0.7.2 for the free sketchpad, **Desktop Doodle** is out.* :video_game:, :desktop_computer:
+
 ## 🎉 Desktop Doodle, version v0.7 (رهانگار رومیزی، پچین نو)
 [Day 29 — December 4, 2026](./Notes/2026-12-04.md) *The new version v0.7, of **Desktop Doodle**, the free sketchpad, is out.* :desktop_computer:
 
