@@ -4,7 +4,7 @@
 - I would be happy to get **comments** and **feedbacks** on my notes and/or about my other repositories.
 - you can also tell me which **topics** you prefer.
 
-## 🎉 Desktop Vector, v0.1.1; and CodeBaaf, version v0.3.1 (  بردار رومیزی و شناسه‌باف، پجینهای نو)
+## 🎉 Desktop Vector, v0.1.1; and CodeBaaf, v0.3.1 (  بردار رومیزی و شناسه‌باف، پجینهای نو)
 [Day 31 — December 18, 2026](./Notes/2026-12-18.md) *The new version v0.1.1, of the vector graphics app **Desktop Vector**, and a new version v0.3.1 for the free Python IDE, **CodeBaaf** are out.* :desktop_computer:
 
 
